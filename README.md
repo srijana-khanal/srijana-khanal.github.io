@@ -3,7 +3,9 @@
 A modern, responsive portfolio website showcasing my skills, experience, and projects in Cloud Infrastructure, Network Engineering and Cybersecurity.
 
 ## 🚀 Live Site
-[https://srijana-khanal.github.io](https://srijana-khanal.github.io)
+[https://srijanakhanal.com](https://srijanakhanal.com)
+
+This portfolio is hosted on Cloudflare Pages and connected to this GitHub repository for automatic deployment.
 
 ## 🛠️ Technologies Used
 - **HTML5** — Semantic markup
